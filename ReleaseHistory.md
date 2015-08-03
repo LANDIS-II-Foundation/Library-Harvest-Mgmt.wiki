@@ -7,7 +7,7 @@ Version 1.1 (alpha 2) -- August 2015
 **Note:** Prior to version 1.1, the source code was stored Google Code SVN. This repository was converted to GitHub in July 2015 and may be browsed [here](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/harvest-mgmt).
  
 Version 1.0.0 (official release) -- 19 February 2015
-* Updated project to use the official release of [SiteHarvestLib](SiteHarvestLibrary) v1.0.0
+* Updated project to use the official release of [SiteHarvestLib](https://github.com/LANDIS-II-Foundation/Libraries/wiki/SiteHarvestLibrary) v1.0.0
 
 Version 1.1 (alpha 1) -- 5 February 2015
 * Resolution for GoogleCode Issue-4 (extra info in prescription file)
@@ -15,7 +15,7 @@ Version 1.1 (alpha 1) -- 5 February 2015
 Version 1.0 (release candidate 1) -- 22 January 2015
 * The library's API has stabilized
 * Updated the project to use the new multi-file staging scripts in SDK v6 release 05.
-* Updated [Site Harvest Library](SiteHarvestLibrary) dependency to v1.0.0-rc1
+* Updated [Site Harvest Library](https://github.com/LANDIS-II-Foundation/Libraries/wiki/SiteHarvestLibrary) dependency to v1.0.0-rc1
 * Resolution for GoogleCode Issue-26 (patch-cutting)
 
 Version 0.7 -- 8 December 2014
@@ -25,4 +25,4 @@ Version 0.6 -- 3 December 2014
 * Library now released as NuGet package instead of as a zip file.
 
 Version 0.5 -- 24 October 2014
-* First release after the original Harvest library was split into two libraries (this library and the [Site Harvest Library](SiteHarvestLibrary).
+* First release after the original Harvest library was split into two libraries (this library and the [Site Harvest Library](https://github.com/LANDIS-II-Foundation/Libraries/wiki/SiteHarvestLibrary).
