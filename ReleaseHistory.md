@@ -3,6 +3,8 @@ Version 1.1 (alpha 2) -- August 2015
 * Enable pre-salvage harvest (new stand requirement tied to Base BDA) and using percentage of stands as harvest target
 * Fix bug which was impacting the ability of stands to meet the MinTimeSinceLastHarvest requirement. The initial time since harvest wasn’t being initialized correctly
 * Resolution for GitHub Issue-4 (Duplicate entries in harvest Summarylog.csv)
+
+**Note:** Prior to version 1.1, the source code was stored Google Code SVN. This repository was converted to GitHub in July 2015 and may be browsed [here](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/harvest-mgmt).
  
 Version 1.0.0 (official release) -- 19 February 2015
 * Updated project to use the official release of [SiteHarvestLib](SiteHarvestLibrary) v1.0.0
