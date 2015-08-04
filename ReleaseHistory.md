@@ -1,8 +1,9 @@
 **Version 1.1 (alpha 2)** -- August 2015
-* Allow a simulation length in the scenario configuration file that is less than the length in the harvest configuration file. Print a warning to the Landis log if the time span of the scenario configuration is less than the harvest configuration file. The current state is to prevent the simulation from running. GitHub issue #2.  
-* Enable pre-salvage harvest (new stand requirement tied to Base BDA) and using percentage of stands as harvest target
-* Fix bug which was impacting the ability of stands to meet the MinTimeSinceLastHarvest requirement. The initial time since harvest wasn’t being initialized correctly
-* Resolution for GitHub Issue-4 (Duplicate entries in harvest Summarylog.csv)
+* Allow a simulation length in the scenario configuration file that is less than the length in the harvest configuration file. Print a warning to the Landis log if the time span of the scenario configuration is less than the harvest configuration file. The current state is to prevent the simulation from running. GitHub issue #2. (LB)  
+* Enable pre-salvage harvest (new stand requirement tied to Base BDA) and using percentage of stands as harvest target (BM)
+* Fix bug which was impacting the ability of stands to meet the MinTimeSinceLastHarvest requirement. The initial time since harvest wasn’t being initialized correctly (BM)
+* Summary Log had duplicate entries for a management area/prescription if the management area/prescription was scheduled to run during different timesteps. There was no check to see if the prescription actually ran during a time period. The code now checks to make sure the prescription ran and there are no long duplicate entries in the summary log. GitHub issue #4. (LB)
+* Add patch-cutting priority parameter so user can decide if patch size or percent cut is more important when both conditions cannot be met when harvesting a stand. GoogleCode issue #26. (LB)
 
 **Note:** Prior to version 1.1, the source code was stored Google Code SVN. This repository was converted to GitHub in July 2015 and may be browsed [here](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/harvest-mgmt).
  
