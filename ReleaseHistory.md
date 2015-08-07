@@ -1,4 +1,4 @@
-**Version 1.1 (alpha 2)** -- August 2015
+**Version 1.1 (release candidate 1)** -- August 2015
 * Allow a simulation length in the scenario configuration file that is less than the length in the harvest configuration file. Print a warning to the Landis log if the time span of the scenario configuration is less than the harvest configuration file. The previous state was to prevent the simulation from running. GitHub issue #2. (LB)  
 * Enable pre-salvage harvest (new stand requirement tied to Base BDA) and using percentage of stands as harvest target (BM)
 * Fix bug which was impacting the ability of stands to meet the MinTimeSinceLastHarvest requirement. The initial time since harvest wasn’t being initialized correctly (BM)
