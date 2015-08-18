@@ -1,11 +1,4 @@
-**Version 1.1 (release candidate 1)** -- August 2015
-* Allow a simulation length in the scenario configuration file that is less than the length in the harvest configuration file. Print a warning to the Landis log if the time span of the scenario configuration is less than the harvest configuration file. The previous state was to prevent the simulation from running. [GitHub issue #2](https://github.com/LANDIS-II-Foundation/Library-Harvest-Mgmt/issues/2). (LB)  
-* Enable pre-salvage harvest (new stand requirement tied to Base BDA) and using percentage of stands as harvest target (BM)
-* Fix bug which was impacting the ability of stands to meet the MinTimeSinceLastHarvest requirement. The initial time since harvest wasn’t being initialized correctly (BM)
-* Summary Log had duplicate entries for a management area/prescription if the management area/prescription was scheduled to run during different timesteps. There was no check to see if the prescription actually ran during a timestep. The code now checks to make sure the prescription ran and there are no longer duplicate entries in the summary log. [GitHub issue #4](https://github.com/LANDIS-II-Foundation/Library-Harvest-Mgmt/issues/4). (LB)
-* Add patch-cutting priority parameter so user can decide if patch size or percent cut is more important when both conditions cannot be met when harvesting a stand. [GitHub issue #1](https://github.com/LANDIS-II-Foundation/Library-Harvest-Mgmt/issues/1). (LB)
-
-**Note:** Prior to version 1.1, the source code was stored Google Code SVN. This repository was converted to GitHub in July 2015 and may be browsed [here](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/harvest-mgmt).
+Note: all releases newer than 1.0.0 are managed using [GitHub releases](https://github.com/LANDIS-II-Foundation/Library-Harvest-Mgmt/releases) functionality.
  
 **Version 1.0.0 (official release)** -- 19 February 2015
 * Updated project to use the official release of [SiteHarvestLib](https://github.com/LANDIS-II-Foundation/Libraries/wiki/SiteHarvestLibrary) v1.0.0
